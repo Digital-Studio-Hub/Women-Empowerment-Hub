@@ -11,6 +11,7 @@ import Home from "@/pages/Home";
 import About from "@/pages/About";
 import Opportunity from "@/pages/Opportunity";
 import Products from "@/pages/Products";
+import Services from "@/pages/Services";
 import Empowerment from "@/pages/Empowerment";
 import Contact from "@/pages/Contact";
 import Privacy from "@/pages/Privacy";
@@ -24,6 +25,7 @@ function Router() {
       <Route path="/about" component={About} />
       <Route path="/opportunity" component={Opportunity} />
       <Route path="/products" component={Products} />
+      <Route path="/services" component={Services} />
       <Route path="/empowerment" component={Empowerment} />
       <Route path="/contact" component={Contact} />
       <Route path="/privacy" component={Privacy} />
