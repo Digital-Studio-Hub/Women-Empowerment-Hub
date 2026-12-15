@@ -48,6 +48,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/services" className="text-sm text-muted-foreground hover:text-primary transition-colors" data-testid="link-footer-services">
+                  Services
+                </Link>
+              </li>
+              <li>
                 <Link href="/empowerment" className="text-sm text-muted-foreground hover:text-primary transition-colors" data-testid="link-footer-empowerment">
                   Empowerment
                 </Link>
